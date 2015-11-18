@@ -16,11 +16,11 @@ Example request http://refugeemaps.eu/_api/hotspots/hamburg.json returns:
     "lng": 9.96277
   },
   "translations": [
-    {language: "english", text: "Mosque inside the Rindermarkthalle, on first floor"},
-    {language: "albanian", text: "Xhamia brenda Rindermarkthalle, në katin e parë"},
-    {language: "german", text: "Moschee in der Rindermarkthalle, im ersten Stock"},
-    {language: "persian", text: "مسجد داخل Rindermarkthalle، در طبقه اول"},
-    {language: "arabic", text: "مسجد داخل Rindermarkthalle، في الطابق الأول"}
+    {"language": "english", "text": "Mosque inside the Rindermarkthalle, on first floor"},
+    {"language": "albanian", "text": "Xhamia brenda Rindermarkthalle, në katin e parë"},
+    {"language": "german", "text": "Moschee in der Rindermarkthalle, im ersten Stock"},
+    {"language": "persian", "text": "مسجد داخل Rindermarkthalle، در طبقه اول"},
+    {"language": "arabic", "text": "مسجد داخل Rindermarkthalle، في الطابق الأول"}
   ]
 },
 …
