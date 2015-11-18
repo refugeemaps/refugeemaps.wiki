@@ -4,7 +4,7 @@
 
 Returns all the hotspots in a region / city. Only working param right now is `hamburg`.
 
-Example request http://refugeemaps.eu/_api/hotspots/hamburg.json returns:
+Example request http://refugeemaps.eu/_api/hotspots/hamburg.json returns something like this:
 
 ```json
 [{
