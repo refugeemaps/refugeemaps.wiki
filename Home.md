@@ -1,8 +1,8 @@
 # API
 
-## `/_api/hotspots/{region}.json`
+## `/_api/hotspots/{location}.json`
 
-Returns all the hotspots in a region / city. Only working param right now is `hamburg`.
+Returns all the hotspots in a location / city. Only working param right now is `hamburg`.
 
 Example request http://refugeemaps.eu/_api/hotspots/hamburg.json returns something like this:
 
