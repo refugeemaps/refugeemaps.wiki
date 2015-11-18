@@ -10,6 +10,7 @@ Example request http://refugeemaps.eu/_api/hotspots/hamburg.json returns:
 [{
   "category": "religion",
   "name": "Yeni Camii",
+  "openingHours": "Opens in the morning and closes in the evening",
   "address": "Bei der Schilleroper 1, 22767 Hamburg, Germany",
   "position": {
     "lat": 53.55813,
