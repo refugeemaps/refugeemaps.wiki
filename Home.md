@@ -27,9 +27,9 @@ Example request http://refugeemaps.eu/_api/locations/hamburg/ returns something 
 
 ```json
 {
-  pois: […],
-  categories: […],
-  languages: […]
+  "pois": […],
+  "categories": […],
+  "languages": […]
 }
 ```
 
