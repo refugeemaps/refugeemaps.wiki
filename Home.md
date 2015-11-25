@@ -1,10 +1,87 @@
 # API
 
-## `/_api/hotspots/{location}.json`
+## `/_api/locations/`
+
+Returns all the locations available.
+
+Example request http://refugeemaps.eu/_api/locations/ returns something like this:
+
+```json
+[{
+  "id": "hamburg",
+  "name" :"Hamburg",
+  "position": {
+    "lat": 53.5510846,
+    "lng": 9.9936818
+  }
+},
+…
+]
+```
+
+## `/_api/locations/{location}/`
+
+Returns all the categories, locations and pois for a location / city.
+
+Example request http://refugeemaps.eu/_api/locations/hamburg/ returns something like this:
+
+```json
+{
+  pois: […],
+  categories: […],
+  languages: […]
+}
+```
+
+See following requests for more information on how these parts look like.
+
+## `/_api/locations/{location}/categories/`
+
+Returns all the categories used for a location / city.
+
+Example request http://refugeemaps.eu/_api/locations/hamburg/categories/ returns something like this:
+
+```json
+[{
+  "Key": "all",
+  "Translations": [
+    {
+      "language": "english",
+      "text": "All categories"
+    }, {
+      "language": "german",
+      "text": "Alle Kategorien"
+    }, {
+      "language": "arabic",
+      "text": "العربية"
+    }
+  ]
+},
+…
+]
+```
+
+## `/_api/locations/{location}/languages/`
+
+Returns all the languages used for a location / city.
+
+Example request http://refugeemaps.eu/_api/locations/hamburg/languages/ returns something like this:
+
+```json
+[{
+  "id": "english",
+  "name": "English",
+  "isRtl": false
+},
+…
+]
+```
+
+## `/_api/locations/{location}/pois/`
 
 Returns all the hotspots in a location / city. Only working param right now is `hamburg`.
 
-Example request http://refugeemaps.eu/_api/hotspots/hamburg.json returns something like this:
+Example request http://refugeemaps.eu/_api/locations/hamburg/pois/ returns something like this:
 
 ```json
 [{
